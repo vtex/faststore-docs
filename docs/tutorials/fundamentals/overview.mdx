@@ -2,48 +2,66 @@
 id: 0
 ---
 
-# Introduction
+# ImmoCam v10
 
-*Learn how we help you build future-proof ecommerce websites with the VTEX IO WebOps CI pipeline and Faststore library.*
+*La plateforme moderne de référence pour rechercher, publier et découvrir des biens immobiliers au Cameroun.*
 
----
+## À propos d'ImmoCam
 
-## How to build an ecommerce store
+ImmoCam est une plateforme immobilière conçue pour faciliter la recherche et la publication d'annonces immobilières au Cameroun.
 
-Modern digital commerce requires composable pieces of **Packaged Business Capabilities (PBC)** to create unique experiences. For example, an ecommerce site may want to use [Algolia](https://www.algolia.com/) as their search engine, [VTEX](https://vtex.com/) for checkout, [Bazaarvoice](https://www.bazaarvoice.com) for reviews, and other specific modules to satisfy particular business needs.
+Les utilisateurs peuvent rechercher des propriétés, consulter leurs informations, voir les photos et contacter directement les propriétaires ou annonceurs.
 
-That means companies now have an open ecosystem with data coming from various sources. In this sense, an API gateway that adapts the incoming data for the frontend might be necessary.
+## Rechercher un bien
 
-![](https://vtexhelp.vtexassets.com/assets/docs/src/EcommerceArchitecture1___bf531fc5cd12195c9c095c0478eac7bf.png)
+ImmoCam permet de rechercher facilement un bien immobilier selon :
 
-Once this gateway is set up, it is necessary to determine which technology you'll use for your store frontend. Independently from this choice, a frontend server that consumes the API gateway will always be required. Notice that, to present the dynamic data of your ecommerce (e.g., price, number of available items), you'll also need to handle Server-Side Rendering (SSR), which will also consume the API gateway. Hence, you'll end up with the following:
+- La ville ou le quartier
+- Le type de propriété
+- Le budget
+- Le titre de l'annonce
 
-![](https://vtexhelp.vtexassets.com/assets/docs/src/EcommerceArchitecture2___cec479467af853198ccd54642cc61c74.png)
+Les annonces disponibles sont affichées de manière claire et adaptée aux téléphones mobiles.
 
-That's enough for the basics. However, to keep evolving an ecommerce, you'll need new deployments. Here is where we have a Control Plane - the part of the architecture that compiles and handles which version of the store is online.
+## Publier une annonce
 
-![](https://vtexhelp.vtexassets.com/assets/docs/src/EcommerceArchitecture3___fb7a3a63a0fe166493e651342e2ab490.png)
+Les propriétaires et annonceurs peuvent publier leurs biens directement depuis leur compte.
 
-## How we help you
+Une annonce peut contenir :
 
-To allow a technology-agnostic backend, we simply established that our Frontend Server is the CDN itself. Just like that, we permit the indirect communication between the frontend and the API gateway via a more powerful Control Plane, which becomes responsible for serving the CDN with the appropriate assets.  In summary, the Control Plane is composed of two main parts:
+- Le titre du bien
+- Le type de propriété
+- Le quartier
+- Le prix
+- La superficie
+- Le nombre de chambres
+- Le nombre de salles de bain
+- Une description
+- Les photos du bien
+- Les coordonnées de contact
+- La localisation du bien
 
-- A Static Site Generator (SSG): a tool that generates static HTML pages from templates and raw data at build-time instead of real-time. There are plenty of SSGs available in the market (e.g., Gatsby, Next.js, Hugo), and you are free to choose the one you prefer.
-- A Jamstack CDN Provider: a CI pipeline focused on stability and performance for the web. There are also plenty of CDN providers, like Netlify, Gatsby Cloud, Vercel and WebOps.
+## Tarifs de publication
 
-This explains the autonomy we give developers to choose their favorite tech stack. Since the Frontend Server is not directly tied to the API gateway, even using React becomes optional.
+Les frais de publication dépendent automatiquement du type de bien :
 
-:::tip
-We understand, however, that freedom can be scary sometimes. That's why, to help you build your store frontend, we deliver the [FastStore](/tutorials/fundamentals/1) - a set of libraries that supports integrations with headless ecommerce platforms, provides ecommerce-focused React components and GA4 compatible analytics functions.
-:::
+- Chambre : **3 000 FCFA**
+- Appartement / Studio : **5 000 FCFA**
+- Maison / Duplex : **10 000 FCFA**
+- Cité / Immeuble : **15 000 FCFA**
 
-Our architecture also gives developers full power over the API Gateway.  This layer is built with a Node.js server. In practice, this means that, as a technology-agnostic solution, you can choose your own communication protocol - GraphQL is no longer obligatory. Notice that here you are single-tenant, i.e., you have your own independent server instance.
+Le tarif est déterminé automatiquement par la plateforme.
 
-![](https://vtexhelp.vtexassets.com/assets/docs/src/EcommerceArchitecture4___187ce92a88e23837fc9cd8f4b41be36e.png)
+## Une plateforme pensée pour le mobile
 
-With so much creativity and freedom space, what we offer is a safe environment for experimenting. By connecting with a Git provider, it's possible to create a team of QA robots that run E2E tests, evaluate code quality, and measure the impact of each Pull Request on a store's performance.
-Don't forget: performance implies an increase in the store's SEO score, conversion rate, and navigation experience!
+ImmoCam v10 est conçu pour offrir une expérience simple, rapide et moderne sur smartphone, tablette et ordinateur.
 
-:::tip
-FastStore is supported right out of the box at WebOps. Use their QA bots to analyze performance, avoid regressions and detect code smells before even deploying anything to production
-:::
+## Comptes utilisateurs
+
+Les utilisateurs peuvent créer un compte, se connecter, gérer leurs annonces et retrouver leurs biens favoris.
+
+## ImmoCam v10
+
+Notre objectif est de construire une plateforme immobilière fiable, accessible et adaptée aux besoins du marché camerounais.
+
+**ImmoCam — Trouvez votre prochain chez-vous.**
